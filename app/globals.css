@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #12233d;
+  --color-volt: #ffc83d;
+  --color-volt-dark: #e5a800;
+  --color-mist: #f3f6fa;
+  --color-line: #dce3ec;
+  --color-slate: #5b6b82;
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+}
+
+body { background: #fff; color: var(--color-ink); font-family: var(--font-sans); }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+:focus-visible { outline: 3px solid var(--color-volt); outline-offset: 2px; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-volt text-ink hover:bg-volt-dark; }
+  .btn-dark { @apply bg-ink text-white hover:bg-ink/90; }
+  .btn-ghost { @apply border border-line bg-white text-ink hover:bg-mist; }
+  .input { @apply w-full rounded-lg border border-line bg-white px-4 py-3 text-base outline-none focus:border-ink; }
+  .panel { @apply rounded-xl border border-line bg-white p-5; }
+  .choice { @apply flex w-full cursor-pointer items-start gap-3 rounded-lg border border-line bg-white p-4 text-left hover:bg-mist; }
+  .choice-on { @apply border-ink bg-mist ring-1 ring-ink; }
+  .chip { @apply rounded-full border border-line bg-white px-4 py-2 text-sm font-medium hover:bg-mist; }
+  .chip-on { @apply border-ink bg-ink text-white hover:bg-ink; }
+}

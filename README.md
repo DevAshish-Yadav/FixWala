@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fixwala – complete frontend (customer, technician, admin) (Next.js App Router, TypeScript, Tailwind)
 
 ## Setup
@@ -54,3 +55,7 @@ Use separate browser profiles or sign out between roles. All data is in localSto
 - Payments, refunds and payouts are only recorded here. Connect Razorpay and your bank or a payouts API
 - Notifications are in-app only. Add WhatsApp or SMS and push on the server
 - Not built: technician before/after photo upload, technician document upload, admin editing of services, prices, coupons and slots, live GPS map
+=======
+# FixWala
+Provide AC and Electrician services
+>>>>>>> 9723f2289731dc0cc9ca7726e428c96fdc0c05ed
